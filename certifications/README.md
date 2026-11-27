@@ -1,3 +1,5 @@
+- *Anthropic* - [Claude Certified Developer - Foundations](https://www.credly.com/badges/9d8ef876-01dc-48f9-bd9d-c8ae4449e21e)
+ <small>Issued Oct 2026</small>
 - *Anthropic* - [Claude Certified Architect - Professional](https://www.credly.com/badges/39052915-f930-4859-880a-ccaaebc7110c)
  <small>Issued Aug 2026</small>
 - *Google Cloud* - [Professional Cloud Architect](https://www.credly.com/badges/2f5bc1a6-792c-4e71-a2e4-e3b09633e0dd)
