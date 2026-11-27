@@ -2,6 +2,24 @@
 
 ## 2026
 
+- _2026 Nov_ [DevFest Paris 2026](https://devfest.gdgparis.fr/) - 🇫🇷 Nanterre, France (1d)
+<span class="detail-tag">Speaker</span>
+<span class="detail-tag tech">Google</span>
+<br><details><summary>Gemma 4 & Serverless GPU ou comment déployer facilement son LLM / [Slides](/slides/2026-11-27-gemma-4-and-serverless-gpu-ou-comment-deployer-facilement-son-llm-at-devfest-paris/ ':ignore')
+</summary>
+<span><em>
+Attendees: 20<br>
+Github source code: https://github.com/jlandure/simple-gemma4-ollama-adk-app
+Linkedin: https://www.linkedin.com/posts/jlandure_devfest-devfestparis-gdg-share-7531642433047162880-O3Zs
+Linkedin: https://www.linkedin.com/posts/jlandure_devfest-share-7523720662318911488-9iCH
+Les solutions d'IA fleurissent : de bonnes pratiques se mettent en place, des frameworks deviennent populaires, le changement de LLM est moins contraignant...
+Par contre, quand il faut aller en production afin de pouvoir héberger son propre LLM pour assurer la sécurité, il n'y a moins de monde.
+Une solution intéressante est de s'appuyer sur les solutions Serverless avec du GPU pour passer moins de temps sur l'infrastructure et plus de temps ailleurs !
+Durant ce talk, nous regarderons comment utiliser Cloud Run GPU de la plateforme Google Cloud pour déployer un LLM open Gemma4.
+</em>
+<img src="/slides/2026-11-27-gemma-4-and-serverless-gpu-ou-comment-deployer-facilement-son-llm-at-devfest-paris/conference.webp">
+</span>
+</details>
 - _2026 Oct_ [IFTTD #356.exe](https://www.ifttd.io/episodes/la-force-de-la-conference-exe) - 💻 Remote
 <span class="detail-tag">Podcast</span>
 <br>La force de la conférence : Pourquoi les devs ont besoin de se retrouver IRL, débrief par Pierre Burgy
