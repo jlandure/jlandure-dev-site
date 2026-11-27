@@ -1,0 +1,20 @@
+conference/README.md
+  s_a5c527c7ef6123::t_9e3c8f2ff04ed6 5-11,15-22
+  s_a5c527c7ef6123::t_efae4a1537fd06 12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5917a33b1ee84372372820cbd5347b1a4207c944",
+  "prompts": {},
+  "sessions": {
+    "s_a5c527c7ef6123": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "41d96257-31f0-451f-b476-4d2a4f04996e",
+        "model": "grok-4.7"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
