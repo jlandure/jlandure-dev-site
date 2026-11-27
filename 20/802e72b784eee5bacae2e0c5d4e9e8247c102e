@@ -1,0 +1,19 @@
+certifications/README.md
+  s_a5c527c7ef6123::t_aaddc9709902d0 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "20802e72b784eee5bacae2e0c5d4e9e8247c102e",
+  "prompts": {},
+  "sessions": {
+    "s_a5c527c7ef6123": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "41d96257-31f0-451f-b476-4d2a4f04996e",
+        "model": "grok-4.7"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
